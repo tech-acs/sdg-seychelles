@@ -1,0 +1,53 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2004,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.39589
+2005,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.06199
+2006,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.73865
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.81882
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.69218
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,4.86393
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,7.15271
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,9.70069
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,10.62556
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,12.15656
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,11.30105
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,12.51515
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,12.77989
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,13.53856
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,17.11492
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,22.92733
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,29.06784
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,33.56452
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,29.83142
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,None,PER_100_POP,2025-03-03T00:00:00,2023,,30.77194
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,6.31523
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,3.94839
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,7.15572
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,11.23242
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,16.36048
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,690,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,15.59112
+2004,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,349.0
+2005,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,948.0
+2006,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,2475.0
+2007,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,3493.0
+2008,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,3417.0
+2009,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,4554.0
+2010,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,6793.0
+2011,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,9412.0
+2012,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,10577.0
+2013,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,12411.0
+2014,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,11827.0
+2015,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,13420.0
+2016,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,14035.0
+2017,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,15221.0
+2018,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,19689.0
+2019,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,26974.0
+2020,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,34966.0
+2021,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,41280.0
+2022,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,37445.0
+2023,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,None,NUMBER,2025-03-24T00:00:00,2023,Jan 2011.,39373.0
+2022,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Estimated,7927.0
+2023,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Estimated,5052.0
+2022,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Estimated data include ‘Fixed wireless Broadband subscriptions’ provided by operators and accessed by customers through or by using 5G or 4G/LTE modem,8982.0
+2023,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Estimated data include ‘Fixed wireless Broadband subscriptions’ provided by operators and accessed by customers through or by using 5G or 4G/LTE modem,14372.0
+2022,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Estimated. Please note that currently all Wired Broadband services are offered with speeds of 20 Mbps and above.,20536.0
+2023,A,0,Seychelles Communications Regulatory Authority,IT_NET_BBNDN,690,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Estimated. Please note that currently all Wired Broadband services are offered with speeds of 20 Mbps and above.,19949.0

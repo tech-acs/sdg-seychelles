@@ -1,0 +1,75 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,AGE,EDUCATION_LEV,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,UIS based on UIS based on SYC - LFS - Labour Force Survey; Repository: ILO-STATISTICS - Micro data processing - Age coverage - minimum age: 15 years old - Age coverage - maximum age: None Data extracted on 25 February 2025.,SE_GPI_PART,690,Y15T24,None,None,RO,2025-03-11T00:00:00,2023,1.19699
+2020,A,0,UIS based on UIS based on SYC - LFS - Labour Force Survey; Repository: ILO-STATISTICS - Micro data processing - Age coverage - minimum age: 15 years old - Age coverage - maximum age: None Data extracted on 25 February 2025.,SE_GPI_PART,690,Y15T24,None,None,RO,2025-03-11T00:00:00,2023,1.14556
+2023,A,0,UIS based on UIS based on SYC - LFS - Labour Force Survey; Repository: ILO-STATISTICS - Micro data processing - Age coverage - minimum age: 15 years old - Age coverage - maximum age: None Data extracted on 25 February 2025.,SE_GPI_PART,690,Y15T24,None,None,RO,2025-03-11T00:00:00,2023,1.17065
+2019,A,0,UIS based on UIS based on SYC - LFS - Labour Force Survey; Repository: ILO-STATISTICS - Micro data processing - Age coverage - minimum age: 15 years old - Age coverage - maximum age: None Data extracted on 25 February 2025.,SE_GPI_PART,690,Y15T64,None,None,RO,2025-03-11T00:00:00,2023,1.25076
+2020,A,0,UIS based on UIS based on SYC - LFS - Labour Force Survey; Repository: ILO-STATISTICS - Micro data processing - Age coverage - minimum age: 15 years old - Age coverage - maximum age: None Data extracted on 25 February 2025.,SE_GPI_PART,690,Y15T64,None,None,RO,2025-03-11T00:00:00,2023,1.2071
+2023,A,0,UIS based on UIS based on SYC - LFS - Labour Force Survey; Repository: ILO-STATISTICS - Micro data processing - Age coverage - minimum age: 15 years old - Age coverage - maximum age: None Data extracted on 25 February 2025.,SE_GPI_PART,690,Y15T64,None,None,RO,2025-03-11T00:00:00,2023,1.15472
+2019,A,0,UIS based on UIS based on SYC - LFS - Labour Force Survey; Repository: ILO-STATISTICS - Micro data processing - Age coverage - minimum age: 15 years old - Age coverage - maximum age: None Data extracted on 25 February 2025.,SE_GPI_PART,690,Y25T54,None,None,RO,2025-03-11T00:00:00,2023,1.5434
+2020,A,0,UIS based on UIS based on SYC - LFS - Labour Force Survey; Repository: ILO-STATISTICS - Micro data processing - Age coverage - minimum age: 15 years old - Age coverage - maximum age: None Data extracted on 25 February 2025.,SE_GPI_PART,690,Y25T54,None,None,RO,2025-03-11T00:00:00,2023,1.57378
+2023,A,0,UIS based on UIS based on SYC - LFS - Labour Force Survey; Repository: ILO-STATISTICS - Micro data processing - Age coverage - minimum age: 15 years old - Age coverage - maximum age: None Data extracted on 25 February 2025.,SE_GPI_PART,690,Y25T54,None,None,RO,2025-03-11T00:00:00,2023,1.67899
+2000,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,690,None,None,None,RO,2025-03-05T00:00:00,2023,0.96387
+2001,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,690,None,None,None,RO,2025-03-05T00:00:00,2023,1.00957
+2002,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,690,None,None,None,RO,2025-03-05T00:00:00,2023,1.0638
+2009,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,690,None,None,None,RO,2025-03-05T00:00:00,2023,0.98726
+2010,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,690,None,None,None,RO,2025-03-05T00:00:00,2023,0.98598
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,690,None,None,None,RO,2025-03-05T00:00:00,2023,1.01856
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,690,None,None,None,RO,2025-03-05T00:00:00,2023,1.07883
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,690,None,None,None,RO,2025-03-05T00:00:00,2023,1.00896
+2021,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,690,None,None,None,RO,2025-03-05T00:00:00,2023,1.01769
+2022,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,690,None,None,None,RO,2025-03-05T00:00:00,2023,0.9488
+2023,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,690,None,None,None,RO,2025-03-05T00:00:00,2023,1.03977
+2000,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,1.13499
+2001,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,0.94352
+2003,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,1.0807
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,0.95285
+2013,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,1.03012
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,1.01423
+2015,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,1.00057
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,1.02863
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,1.00575
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,1.0
+2019,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,1.02155
+2020,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,0.98854
+2022,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,1.00855
+2023,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2023,1.02088
+2000,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,2.0
+2001,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,0.80412
+2002,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,2.0
+2003,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,2.0
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,2.0
+2013,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,2.0
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,2.0
+2015,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,2.0
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,0.85946
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,0.85638
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,2.0
+2019,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,0.86145
+2020,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,0.78571
+2021,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,0.68293
+2022,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,0.69481
+2023,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2023,0.73295
+2000,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,1.0905
+2003,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,1.16068
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,1.04411
+2013,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,1.1945
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,1.06094
+2015,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,1.08051
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,1.02497
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,1.04601
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,1.00621
+2019,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,0.9584
+2020,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,0.96182
+2021,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,1.04149
+2022,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,0.79049
+2023,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,690,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2023,1.11383
+2006,A,0,Southern and Eastern Africa Consortium for Monitoring Educational Quality (SACMEQ) IV. Students achieving at least proficiency Level 5. Grade 6 Data extracted on 25 February 2025.,SE_TOT_GPI,690,None,ISCED11_1,SKILL_MATH,RO,2025-03-05T00:00:00,2013,1.32086
+2013,A,0,Southern and Eastern Africa Consortium for Monitoring Educational Quality (SACMEQ) IV. Students achieving at least proficiency Level 5. Grade 6 Data extracted on 25 February 2025.,SE_TOT_GPI,690,None,ISCED11_1,SKILL_MATH,RO,2025-03-05T00:00:00,2013,1.26202
+2006,A,0,Southern and Eastern Africa Consortium for Monitoring Educational Quality (SACMEQ) IV. Students achieving at least proficiency Level 5. Grade 6 Data extracted on 25 February 2025.,SE_TOT_GPI,690,None,ISCED11_1,SKILL_READ,RO,2025-03-05T00:00:00,2013,1.30511
+2013,A,0,Southern and Eastern Africa Consortium for Monitoring Educational Quality (SACMEQ) IV. Students achieving at least proficiency Level 5. Grade 6 Data extracted on 25 February 2025.,SE_TOT_GPI,690,None,ISCED11_1,SKILL_READ,RO,2025-03-05T00:00:00,2013,1.21468
+2006,A,0,Southern and Eastern Africa Consortium for Monitoring Educational Quality (SACMEQ). Students achieving at least proficiency Level 5. Grade 6 Data extracted on 25 February 2025.,SE_TOT_RUPI,690,None,ISCED11_1,SKILL_MATH,RO,2025-03-05T00:00:00,2006,0.95899
+2006,A,0,Southern and Eastern Africa Consortium for Monitoring Educational Quality (SACMEQ). Students achieving at least proficiency Level 5. Grade 6 Data extracted on 25 February 2025.,SE_TOT_RUPI,690,None,ISCED11_1,SKILL_READ,RO,2025-03-05T00:00:00,2006,0.99411
+2006,A,0,Southern and Eastern Africa Consortium for Monitoring Educational Quality (SACMEQ) IV. Students achieving at least proficiency Level 5. Grade 6 Data extracted on 25 February 2025.,SE_TOT_SESPI,690,None,ISCED11_1,SKILL_MATH,RO,2025-03-05T00:00:00,2013,0.28571
+2013,A,0,Southern and Eastern Africa Consortium for Monitoring Educational Quality (SACMEQ) IV. Students achieving at least proficiency Level 5. Grade 6 Data extracted on 25 February 2025.,SE_TOT_SESPI,690,None,ISCED11_1,SKILL_MATH,RO,2025-03-05T00:00:00,2013,0.84258
+2006,A,0,Southern and Eastern Africa Consortium for Monitoring Educational Quality (SACMEQ) IV. Students achieving at least proficiency Level 5. Grade 6 Data extracted on 25 February 2025.,SE_TOT_SESPI,690,None,ISCED11_1,SKILL_READ,RO,2025-03-05T00:00:00,2013,0.56813
+2013,A,0,Southern and Eastern Africa Consortium for Monitoring Educational Quality (SACMEQ) IV. Students achieving at least proficiency Level 5. Grade 6 Data extracted on 25 February 2025.,SE_TOT_SESPI,690,None,ISCED11_1,SKILL_READ,RO,2025-03-05T00:00:00,2013,0.91236

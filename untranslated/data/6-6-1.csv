@@ -1,0 +1,284 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2005,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,16.41243
+2006,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,18.54365
+2007,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,9.53757
+2008,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,7.78624
+2009,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,8.94028
+2010,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,6.48029
+2011,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,-6.0201
+2012,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,4.00479
+2013,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,5.798
+2014,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,7.40476
+2015,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,4.99207
+2016,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,25.5594
+2017,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,28.88112
+2018,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,28.60984
+2019,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,21.47572
+2020,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,24.28691
+2021,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,11.75139
+2022,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAC,690,PT,2024-05-08T00:00:00,2017-2021,9.19371
+2000,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.3045
+2001,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.47358
+2002,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.73074
+2003,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.98096
+2004,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.24544
+2005,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.39549
+2006,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.42104
+2007,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.31308
+2008,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.29208
+2009,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.30592
+2010,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.27643
+2011,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.12658
+2012,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.24675
+2013,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.26825
+2014,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.28751
+2015,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.25859
+2016,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.50514
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.54496
+2018,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.54171
+2019,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.45619
+2020,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.48988
+2021,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.33962
+2022,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.30896
+2000,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0662
+2001,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.10295
+2002,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.15886
+2003,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.21325
+2004,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.27075
+2005,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.30337
+2006,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.30892
+2007,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.28545
+2008,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.28089
+2009,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.2839
+2010,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.27748
+2011,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.24491
+2012,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.27103
+2013,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.27571
+2014,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.27989
+2015,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.27361
+2016,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.3272
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.33586
+2018,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.33515
+2019,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.31656
+2020,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.32389
+2021,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.29122
+2022,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_PWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.28456
+2005,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,14.45095
+2006,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,26.27249
+2007,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,14.97092
+2008,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,8.75911
+2009,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,3.39002
+2010,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,-2.17647
+2011,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,-14.23978
+2012,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,-13.24088
+2013,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,-6.4051
+2014,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,3.53736
+2015,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,14.17438
+2016,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,28.56237
+2017,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,50.41742
+2018,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,62.88501
+2019,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,74.20602
+2020,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,77.84362
+2021,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,86.55758
+2022,B,0,Extent area change calculated using the median spatial extent for the new baseline reference period (2000-2019),Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAC,690,PT,2024-05-08T00:00:00,2017-2021,87.39491
+2000,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.54608
+2001,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.32322
+2002,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.79327
+2003,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.31029
+2004,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.80365
+2005,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,2.33187
+2006,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,2.57273
+2007,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,2.34247
+2008,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,2.2159
+2009,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,2.10651
+2010,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.9931
+2011,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.74732
+2012,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.76767
+2013,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,1.90694
+2014,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,2.10951
+2015,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,2.32624
+2016,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,2.61938
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,3.06467
+2018,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,3.31869
+2019,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,3.54935
+2020,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,3.62346
+2021,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,3.801
+2022,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAN,690,KM2,2023-03-30T00:00:00,2017-2021,3.81806
+2000,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.11871
+2001,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.07027
+2002,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.17245
+2003,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.28485
+2004,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.3921
+2005,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.50693
+2006,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.55929
+2007,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.50923
+2008,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.48172
+2009,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.45794
+2010,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.43328
+2011,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.37985
+2012,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.38428
+2013,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.41455
+2014,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.45859
+2015,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.5057
+2016,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.56943
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.66623
+2018,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.72145
+2019,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.7716
+2020,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.78771
+2021,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.82631
+2022,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_LKRV_SWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.83001
+2000,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2001,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2002,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2003,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2004,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2005,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2006,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2007,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2008,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2009,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2010,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2011,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2012,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2013,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2014,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2015,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2016,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2018,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2019,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2020,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2021,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2022,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2000,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2001,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2002,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2003,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2004,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2005,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2006,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2007,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2008,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2009,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2010,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2011,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2012,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2013,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2014,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2015,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2016,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2018,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2019,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2020,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2021,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2022,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MNWAP,690,PT,2025-03-21T00:00:00,2017-2021,0.0
+2000,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2001,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2002,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2003,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2004,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2005,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2006,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2007,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2008,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2009,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2010,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2011,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2012,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2013,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2014,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2015,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2016,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2018,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2019,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2020,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2021,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2022,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAN,690,KM2,2023-03-30T00:00:00,2017-2021,0.0
+2000,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2001,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2002,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2003,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2004,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2005,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2006,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2007,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2008,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2009,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2010,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2011,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2012,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2013,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2014,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2015,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2016,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2018,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2019,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2020,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2021,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2022,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RSRV_MXWAP,690,PT,2025-05-21T00:00:00,2017-2021,0.0
+2005,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2006,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2007,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2008,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2009,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2010,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2011,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2012,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2013,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2014,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2015,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2016,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2018,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2019,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2020,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2021,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2022,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2023,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2024,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MNRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2005,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2006,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2007,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2008,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2009,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2010,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2011,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2012,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2013,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2014,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2015,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2016,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2018,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2019,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2020,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2021,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2022,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2023,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2024,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_RVR_MXRVFLN,690,M3_PER_SEC,2025-05-13T00:00:00,2019-2023,0.0
+2007,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGC,690,PT,2023-03-30T00:00:00,2020,0.20396
+2008,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGC,690,PT,2023-03-30T00:00:00,2020,0.20396
+2009,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGC,690,PT,2023-03-30T00:00:00,2020,0.2542
+2010,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGC,690,PT,2023-03-30T00:00:00,2020,0.10499
+2015,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGC,690,PT,2023-03-30T00:00:00,2020,-0.0427
+2016,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGC,690,PT,2023-03-30T00:00:00,2020,-0.31584
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGC,690,PT,2023-03-30T00:00:00,2020,-0.27792
+2018,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGC,690,PT,2023-03-30T00:00:00,2020,-0.20427
+2019,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGC,690,PT,2023-03-30T00:00:00,2020,-0.00478
+2020,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGC,690,PT,2023-03-30T00:00:00,2020,-0.02973
+2000,A,0,Represent 1996 proxy,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGN,690,KM2,2023-03-30T00:00:00,2020,3.83163
+2007,A,0,Represent 1996 proxy,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGN,690,KM2,2023-03-30T00:00:00,2020,3.83945
+2008,A,0,Represent 1996 proxy,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGN,690,KM2,2023-03-30T00:00:00,2020,3.83945
+2009,A,0,Represent 1996 proxy,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGN,690,KM2,2023-03-30T00:00:00,2020,3.84137
+2010,A,0,Represent 1996 proxy,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGN,690,KM2,2023-03-30T00:00:00,2020,3.83566
+2015,A,0,Represent 1996 proxy,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGN,690,KM2,2023-03-30T00:00:00,2020,3.83
+2016,A,0,Represent 1996 proxy,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGN,690,KM2,2023-03-30T00:00:00,2020,3.81953
+2017,A,0,Represent 1996 proxy,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGN,690,KM2,2023-03-30T00:00:00,2020,3.82099
+2018,A,0,Represent 1996 proxy,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGN,690,KM2,2023-03-30T00:00:00,2020,3.82381
+2019,A,0,Represent 1996 proxy,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGN,690,KM2,2023-03-30T00:00:00,2020,3.83145
+2020,A,0,Represent 1996 proxy,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_MANGN,690,KM2,2023-03-30T00:00:00,2020,3.8305
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_WTLN,690,KM2,2023-03-30T00:00:00,2016-2018,11.78017
+2017,A,0,,Global Surface Water Explorer extraction for UN Environment Programme,EN_WBE_WTLP,690,PT,2023-03-30T00:00:00,2016-2018,11.5

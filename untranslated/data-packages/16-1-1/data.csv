@@ -1,0 +1,77 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2004,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",11.34
+2006,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",9.96
+2007,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",8.75
+2008,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",6.48
+2009,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",14.95
+2010,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",9.48
+2011,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",16.49
+2012,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",4.02
+2013,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",17.63
+2014,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",15.29
+2015,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",6.53
+2016,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",10.93
+2017,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",6.23
+2018,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",7.82
+2019,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",8.5
+2020,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",7.48
+2021,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",4.07
+2022,A,0,National Statistical Office,VC_IHR_PSRC,690,None,PER_100000_POP,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",7.97
+2004,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,F,PER_100000_POP,2025-03-21T00:00:00,2014,,4.25
+2006,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,F,PER_100000_POP,2025-03-21T00:00:00,2014,,5.9
+2007,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,F,PER_100000_POP,2025-03-21T00:00:00,2014,,3.31
+2008,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,F,PER_100000_POP,2025-03-21T00:00:00,2014,,2.71
+2009,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,F,PER_100000_POP,2025-03-21T00:00:00,2014,,6.27
+2010,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,F,PER_100000_POP,2025-03-21T00:00:00,2014,,2.85
+2011,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,F,PER_100000_POP,2025-03-21T00:00:00,2014,,11.02
+2012,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,F,PER_100000_POP,2025-03-21T00:00:00,2014,,0.95
+2013,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,F,PER_100000_POP,2025-03-21T00:00:00,2014,,13.72
+2014,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,F,PER_100000_POP,2025-03-21T00:00:00,2014,,5.06
+2004,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,M,PER_100000_POP,2025-03-21T00:00:00,2014,,18.04
+2006,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,M,PER_100000_POP,2025-03-21T00:00:00,2014,,13.73
+2007,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,M,PER_100000_POP,2025-03-21T00:00:00,2014,,13.77
+2008,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,M,PER_100000_POP,2025-03-21T00:00:00,2014,,9.95
+2009,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,M,PER_100000_POP,2025-03-21T00:00:00,2014,,22.88
+2010,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,M,PER_100000_POP,2025-03-21T00:00:00,2014,,15.48
+2011,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,M,PER_100000_POP,2025-03-21T00:00:00,2014,,21.4
+2012,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,M,PER_100000_POP,2025-03-21T00:00:00,2014,,6.74
+2013,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,M,PER_100000_POP,2025-03-21T00:00:00,2014,,21.06
+2014,A,0,World Health Organization Mortality Database,VC_IHR_PSRC,690,M,PER_100000_POP,2025-03-21T00:00:00,2014,,24.17
+2004,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",10.0
+2006,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",9.0
+2007,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",8.0
+2008,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",6.0
+2009,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",14.0
+2010,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",9.0
+2011,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",16.0
+2012,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",4.0
+2013,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",18.0
+2014,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",16.0
+2015,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",7.0
+2016,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",12.0
+2017,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",7.0
+2018,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",9.0
+2019,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",10.0
+2020,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",9.0
+2021,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",5.0
+2022,A,0,National Statistical Office,VC_IHR_PSRCN,690,None,NUMBER,2025-03-21T00:00:00,2022,"Murder, Manslaughter and Infanticide",10.0
+2004,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,F,NUMBER,2025-03-21T00:00:00,2014,,2.0
+2006,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,F,NUMBER,2025-03-21T00:00:00,2014,,3.0
+2007,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,F,NUMBER,2025-03-21T00:00:00,2014,,1.0
+2008,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,F,NUMBER,2025-03-21T00:00:00,2014,,1.0
+2009,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,F,NUMBER,2025-03-21T00:00:00,2014,,3.0
+2010,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,F,NUMBER,2025-03-21T00:00:00,2014,,1.0
+2011,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,F,NUMBER,2025-03-21T00:00:00,2014,,5.0
+2012,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,F,NUMBER,2025-03-21T00:00:00,2014,,0.0
+2013,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,F,NUMBER,2025-03-21T00:00:00,2014,,7.0
+2014,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,F,NUMBER,2025-03-21T00:00:00,2014,,2.0
+2004,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,M,NUMBER,2025-03-21T00:00:00,2014,,8.0
+2006,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,M,NUMBER,2025-03-21T00:00:00,2014,,6.0
+2007,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,M,NUMBER,2025-03-21T00:00:00,2014,,7.0
+2008,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,M,NUMBER,2025-03-21T00:00:00,2014,,5.0
+2009,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,M,NUMBER,2025-03-21T00:00:00,2014,,11.0
+2010,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,M,NUMBER,2025-03-21T00:00:00,2014,,8.0
+2011,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,M,NUMBER,2025-03-21T00:00:00,2014,,11.0
+2012,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,M,NUMBER,2025-03-21T00:00:00,2014,,4.0
+2013,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,M,NUMBER,2025-03-21T00:00:00,2014,,11.0
+2014,A,0,World Health Organization Mortality Database,VC_IHR_PSRCN,690,M,NUMBER,2025-03-21T00:00:00,2014,,14.0

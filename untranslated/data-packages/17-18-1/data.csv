@@ -1,0 +1,18 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2017,A,0,Insufficient information to calculate a value of the index.,World Bank Development Data Group,IQ_SPI_PIL4,690,IX,2025-05-19T00:00:00,2023,59.06667
+2018,A,0,Insufficient information to calculate a value of the index.,World Bank Development Data Group,IQ_SPI_PIL4,690,IX,2025-05-19T00:00:00,2023,60.24167
+2019,A,0,Insufficient information to calculate a value of the index.,World Bank Development Data Group,IQ_SPI_PIL4,690,IX,2025-05-19T00:00:00,2023,60.24167
+2020,A,0,Insufficient information to calculate a value of the index.,World Bank Development Data Group,IQ_SPI_PIL4,690,IX,2025-05-19T00:00:00,2023,61.04167
+2021,A,0,Insufficient information to calculate a value of the index.,World Bank Development Data Group,IQ_SPI_PIL4,690,IX,2025-05-19T00:00:00,2023,56.875
+2022,A,0,Insufficient information to calculate a value of the index.,World Bank Development Data Group,IQ_SPI_PIL4,690,IX,2025-05-19T00:00:00,2023,57.3
+2023,A,0,Insufficient information to calculate a value of the index.,World Bank Development Data Group,IQ_SPI_PIL4,690,IX,2025-05-19T00:00:00,2023,57.3
+2016,A,0,,World Bank Development Data Group,IQ_SPI_PIL5,690,IX,2025-05-19T00:00:00,2023,55.0
+2017,A,0,,World Bank Development Data Group,IQ_SPI_PIL5,690,IX,2025-05-19T00:00:00,2023,50.0
+2018,A,0,,World Bank Development Data Group,IQ_SPI_PIL5,690,IX,2025-05-19T00:00:00,2023,50.0
+2019,A,0,,World Bank Development Data Group,IQ_SPI_PIL5,690,IX,2025-05-19T00:00:00,2023,50.0
+2020,A,0,,World Bank Development Data Group,IQ_SPI_PIL5,690,IX,2025-05-19T00:00:00,2023,50.0
+2021,A,0,,World Bank Development Data Group,IQ_SPI_PIL5,690,IX,2025-05-19T00:00:00,2023,60.0
+2022,A,0,,World Bank Development Data Group,IQ_SPI_PIL5,690,IX,2025-05-19T00:00:00,2023,70.0
+2023,A,0,,World Bank Development Data Group,IQ_SPI_PIL5,690,IX,2025-05-19T00:00:00,2023,70.0
+2022,A,0,,Open Data Inventory (ODIN) 2024/2025,SG_STT_ODIN,690,IX,2025-04-29T00:00:00,2024,45.8
+2024,A,0,,Open Data Inventory (ODIN) 2024/2025,SG_STT_ODIN,690,IX,2025-04-29T00:00:00,2024,48.6

@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2006,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Seychelles - Household Budget Surveys 2013 - World Bank SSAPOV serie,SH_XPD_EARN10,690,PT,2024-12-03T00:00:00,2013,0.07
+2013,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Seychelles - Household Budget Surveys 2013 - World Bank SSAPOV serie,SH_XPD_EARN10,690,PT,2024-12-03T00:00:00,2013,2.56
+2006,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Seychelles - Household Budget Surveys 2013 - World Bank SSAPOV serie,SH_XPD_EARN25,690,PT,2024-12-03T00:00:00,2013,0.0
+2013,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Seychelles - Household Budget Surveys 2013 - World Bank SSAPOV serie,SH_XPD_EARN25,690,PT,2024-12-03T00:00:00,2013,1.3

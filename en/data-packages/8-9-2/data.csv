@@ -1,0 +1,6 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2014,A,0,"Estimation from data in the Worker and Sector Profiles database, ILOSTAT, based on the Industrial Classification of Economic Activities [ISIC]",ST_EMP_TRSMN,690,NUMBER,2025-03-27T00:00:00,2020,11967
+2015,A,0,"Estimation from data in the Worker and Sector Profiles database, ILOSTAT, based on the Industrial Classification of Economic Activities [ISIC]",ST_EMP_TRSMN,690,NUMBER,2025-03-27T00:00:00,2020,6209
+2016,A,0,"Estimation from data in the Worker and Sector Profiles database, ILOSTAT, based on the Industrial Classification of Economic Activities [ISIC]",ST_EMP_TRSMN,690,NUMBER,2025-03-27T00:00:00,2020,10379
+2019,A,0,"Estimation from data in the Worker and Sector Profiles database, ILOSTAT, based on the Industrial Classification of Economic Activities [ISIC]",ST_EMP_TRSMN,690,NUMBER,2025-03-27T00:00:00,2020,10196
+2020,A,0,"Estimation from data in the Worker and Sector Profiles database, ILOSTAT, based on the Industrial Classification of Economic Activities [ISIC]",ST_EMP_TRSMN,690,NUMBER,2025-03-27T00:00:00,2020,8200

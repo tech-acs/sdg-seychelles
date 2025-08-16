@@ -1,0 +1,25 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2000,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020 and FAOSTAT,AG_LND_FRST,690,PT,2025-03-21T00:00:00,2020,73.26
+2010,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020 and FAOSTAT,AG_LND_FRST,690,PT,2025-03-21T00:00:00,2020,73.26
+2015,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020 and FAOSTAT,AG_LND_FRST,690,PT,2025-03-21T00:00:00,2020,73.26
+2016,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020 and FAOSTAT,AG_LND_FRST,690,PT,2025-03-21T00:00:00,2020,73.26
+2017,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020 and FAOSTAT,AG_LND_FRST,690,PT,2025-03-21T00:00:00,2020,73.26
+2018,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020 and FAOSTAT,AG_LND_FRST,690,PT,2025-03-21T00:00:00,2020,73.26
+2019,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020 and FAOSTAT,AG_LND_FRST,690,PT,2025-03-21T00:00:00,2020,73.26
+2020,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020 and FAOSTAT,AG_LND_FRST,690,PT,2025-03-21T00:00:00,2020,73.26
+2000,A,3,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTN,690,HA,2025-03-21T00:00:00,2020,33.7
+2010,A,3,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTN,690,HA,2025-03-21T00:00:00,2020,33.7
+2015,A,3,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTN,690,HA,2025-03-21T00:00:00,2020,33.7
+2016,A,3,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTN,690,HA,2025-03-21T00:00:00,2020,33.7
+2017,A,3,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTN,690,HA,2025-03-21T00:00:00,2020,33.7
+2018,A,3,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTN,690,HA,2025-03-21T00:00:00,2020,33.7
+2019,A,3,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTN,690,HA,2025-03-21T00:00:00,2020,33.7
+2020,A,3,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTN,690,HA,2025-03-21T00:00:00,2020,33.7
+2000,I,3,,FAO. FAOSTAT,AG_LND_TOTL,690,HA,2025-03-21T00:00:00,2020,46.0
+2010,I,3,,FAO. FAOSTAT,AG_LND_TOTL,690,HA,2025-03-21T00:00:00,2020,46.0
+2015,I,3,,FAO. FAOSTAT,AG_LND_TOTL,690,HA,2025-03-21T00:00:00,2020,46.0
+2016,I,3,,FAO. FAOSTAT,AG_LND_TOTL,690,HA,2025-03-21T00:00:00,2020,46.0
+2017,I,3,,FAO. FAOSTAT,AG_LND_TOTL,690,HA,2025-03-21T00:00:00,2020,46.0
+2018,I,3,,FAO. FAOSTAT,AG_LND_TOTL,690,HA,2025-03-21T00:00:00,2020,46.0
+2019,I,3,,FAO. FAOSTAT,AG_LND_TOTL,690,HA,2025-03-21T00:00:00,2020,46.0
+2020,I,3,,FAO. FAOSTAT,AG_LND_TOTL,690,HA,2025-03-21T00:00:00,2020,46.0

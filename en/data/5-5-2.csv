@@ -1,0 +1,18 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2011,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTL,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,40.8
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTL,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,49.01
+2015,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTL,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,47.98
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTL,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,45.51
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTL,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,46.84
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTL,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,47.81
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTL,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,47.7
+2020,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTL,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,41.83
+2023,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTL,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,49.62
+2023,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTL_19ICLS,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,49.62
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTN,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,44.87
+2015,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTN,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,49.0
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTN,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,43.79
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTN,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,47.35
+2020,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTN,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,40.0
+2023,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTN,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,50.26
+2023,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Labour Force Survey,IC_GEN_MGTN_19ICLS,690,F,Y_GE15,PT,2025-03-15T00:00:00,2023,50.26

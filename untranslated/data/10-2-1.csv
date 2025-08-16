@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1999,A,0,Based on data from HBS. Estimated from unit-record income data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,690,B50,PT,2025-08-11T00:00:00,2018,14.9
+2006,A,0,Based on data from HBS. Estimated from unit-record income data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,690,B50,PT,2025-08-11T00:00:00,2018,16.1
+2013,A,0,Based on data from HBS. Estimated from unit-record income data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,690,B50,PT,2025-08-11T00:00:00,2018,12.6
+2018,A,0,Based on data from HBS. Estimated from unit-record income data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,690,B50,PT,2025-08-11T00:00:00,2018,14.3

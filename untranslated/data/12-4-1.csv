@@ -1,0 +1,14 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,"Ministry of Agriculture, Climate Change and Environment",SG_HAZ_CMRBASEL,690,PT,2025-03-21T00:00:00,2020-2024,33.0
+2020,A,0,"Ministry of Agriculture, Climate Change and Environment",SG_HAZ_CMRBASEL,690,PT,2025-03-21T00:00:00,2020-2024,20.0
+2025,A,0,"Ministry of Agriculture, Climate Change and Environment",SG_HAZ_CMRBASEL,690,PT,2025-03-21T00:00:00,2020-2024,60.0
+2020,A,0,Ministry of Environment Energy and Climate Change,SG_HAZ_CMRMNMT,690,PT,2025-03-25T00:00:00,2020-2024,33.33
+2025,A,0,Ministry of Environment Energy and Climate Change,SG_HAZ_CMRMNMT,690,PT,2025-03-25T00:00:00,2020-2024,66.67
+2015,A,0,"Ministry of Agriculture, Climate Change & Environment",SG_HAZ_CMRMNTRL,690,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,"Ministry of Agriculture, Climate Change & Environment",SG_HAZ_CMRMNTRL,690,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,"Ministry of Agriculture, Climate Change & Environment",SG_HAZ_CMRMNTRL,690,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,"Ministry of Agriculture, Climate Change and Environment",SG_HAZ_CMRROTDAM,690,PT,2025-03-21T00:00:00,2020-2024,10.0
+2025,A,0,"Ministry of Agriculture, Climate Change and Environment",SG_HAZ_CMRROTDAM,690,PT,2025-03-21T00:00:00,2020-2024,8.2
+2015,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,690,PT,2025-03-21T00:00:00,2020-2024,33.0
+2020,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,690,PT,2025-03-21T00:00:00,2020-2024,63.0
+2025,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,690,PT,2025-03-21T00:00:00,2020-2024,60.0
